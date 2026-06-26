@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport" />
+    <title>CYBERTRON | Movies Archive</title>
+
+        <!-- ========================= -->
+    <!-- Basic SEO -->
+    <!-- ========================= -->
+    <title>CYBERTRON | Transformers Tribute Website</title>
+    <meta name="description"
+        content="A cinematic Transformers tribute experience featuring Autobots, Decepticons, movies, characters, gallery, and the war for Cybertron.">
+    <meta name="keywords"
+        content="Transformers, Cybertron, Optimus Prime, Bumblebee, Megatron, Autobots, Decepticons, Transformers Movies">
+    <meta name="author" content="Vikas Yadav">
+    <meta name="robots" content="index, follow">
+
+    <!-- ========================= -->
+    <!-- Theme Color -->
+    <!-- ========================= -->
+    <meta name="theme-color" content="#000000">
+
+    <!-- ========================= -->
+    <!-- Favicon -->
+    <!-- ========================= -->
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="../assets/images/favicon.png">
+
+    <!-- ========================= -->
+    <!-- Open Graph Tags -->
+    <!-- ========================= -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta property="og:description"
+        content="Explore the world of Autobots and Decepticons through a premium cinematic Transformers tribute experience.">
+    <meta property="og:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+    <meta property="og:url" content="https://cybertronuniverse.netlify.app/movies/index.html">
+    <meta property="og:site_name" content="CYBERTRON">
+
+    <!-- ========================= -->
+    <!-- Twitter / X Cards -->
+    <!-- ========================= -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta name="twitter:description" content="A premium cinematic Transformers tribute experience.">
+    <meta name="twitter:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+
+    <!-- ========================= -->
+    <!-- Mobile Optimization -->
+    <!-- ========================= -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+    <!-- Keep previous fonts for consistency but add Orbitron for the movie theme as requested -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Manrope:wght@200;300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="../home/style.css" /> <!-- base styles -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar"></div>
+
+    <!-- TopNavBar -->
+    <nav class="navbar">
+        <div class="brand-logo">
+            CYBERTRON
+        </div>
+        <div class="nav-links">
+            <a class="nav-link" href="../index.html">Home</a>
+            <a class="nav-link" href="../about/index.html">About</a>
+            <a class="nav-link" href="../characters/index.html">Characters</a>
+            <a class="nav-link active" href="index.html">Movies</a>
+            <a class="nav-link" href="../gallery/index.html">Gallery</a>
+            <a class="nav-link" href="../contact/index.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="hamburger-btn" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="material-symbols-outlined hamburger-icon" id="hamburger-icon">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-nav-links">
+            <a class="mobile-nav-link" href="../index.html">Home</a>
+            <a class="mobile-nav-link" href="../about/index.html">About</a>
+            <a class="mobile-nav-link" href="../characters/index.html">Characters</a>
+            <a class="mobile-nav-link" href="index.html">Movies</a>
+            <a class="mobile-nav-link" href="../gallery/index.html">Gallery</a>
+            <a class="mobile-nav-link" href="../contact/index.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section with Latest Movie Featured -->
+    <section class="movies-hero">
+        <div class="hero-bg">
+            <img data-alt="Epic Transformers battle background"
+                src="https://images.unsplash.com/photo-1614914135224-916ebca0bc93?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80"
+                alt="Cinematic background" />
+            <div class="movies-hero-overlay"></div>
+            <div class="scanline-overlay scanline"></div>
+        </div>
+        <div class="movies-hero-content">
+            <div class="system-status">
+                <span class="system-status-text">Cinema Database // Accessing Visuals</span>
+            </div>
+            <h1 class="movies-headline">
+                Transformers<br /><span class="accent-text">Movies</span>
+            </h1>
+            <p class="movies-subtitle">
+                Journey Through the Cinematic Universe
+            </p>
+
+            <!-- Featured "Latest Movie" Card -->
+            <div class="featured-movie glass-panel">
+                <img class="featured-poster"
+                    src="../assets/images/m-transformer23.webp"
+                    alt="Rise of the Beasts" />
+                <div class="featured-info">
+                    <span class="card-label cyan">LATEST RELEASE // LIVE ACTION</span>
+                    <h2 class="featured-title">Rise of the Beasts</h2>
+                    <p class="featured-desc">
+                        Returning to the action and spectacle that have captured moviegoers around the world,
+                        Transformers: Rise of the Beasts will take audiences on a '90s globetrotting adventure with the
+                        Autobots and introduce a whole new faction of Transformer – the Maximals – to join them as
+                        allies in the existing battle for earth.
+                    </p>
+                    <div class="hero-actions" style="margin-top: 1.5rem;">
+                        <button class="btn-primary" onclick="openTrailer()">Watch Trailer</button>
+                        <button class="btn-secondary" onclick="openModal('beasts')">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-indicator-text">Scroll to Initialize</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section section">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="live">Live Action</button>
+            <button class="filter-btn" data-filter="animated">Animated</button>
+            <button class="filter-btn" data-filter="latest">Latest</button>
+        </div>
+    </section>
+
+    <!-- Movies Grid -->
+    <section class="movies-grid-section section" style="padding-top: 2rem;">
+        <div class="movie-grid" id="movies-container">
+            <!-- Movie cards will be dynamically inserted here via JS or written directly -->
+
+            <!-- 1. Transformers -->
+            <div class="movie-card glass-panel filter-item" data-category="live">
+                <div class="poster-container">
+                    <img src="../assets/images/m-transformer07.webp"
+                        alt="Transformers 2007 poster">
+                    <div class="poster-overlay">
+                        <button class="view-details-btn" onclick="openModal('tf1')">View Details</button>
+                    </div>
+                    <div class="rating-badge">★ 7.0</div>
+                </div>
+                <div class="movie-card-info">
+                    <span class="movie-year">2007</span> • <span class="movie-genre">Sci-Fi / Action</span>
+                    <h3 class="movie-title">Transformers</h3>
+                    <p class="movie-short-desc">An ancient struggle between two Cybertronian races comes to Earth.</p>
+                </div>
+            </div>
+
+            <!-- 2. Revenge of the Fallen -->
+            <div class="movie-card glass-panel filter-item" data-category="live">
+                <div class="poster-container">
+                    <img src="../assets/images/m-transformer09.webp"
+                        alt="Revenge of the Fallen poster">
+                    <div class="poster-overlay">
+                        <button class="view-details-btn" onclick="openModal('tf2')">View Details</button>
+                    </div>
+                    <div class="rating-badge">★ 6.0</div>
+                </div>
+                <div class="movie-card-info">
+                    <span class="movie-year">2009</span> • <span class="movie-genre">Sci-Fi / Action</span>
+                    <h3 class="movie-title">Revenge of the Fallen</h3>
+                    <p class="movie-short-desc">Sam Witwicky leaves the Autobots behind for a normal life.</p>
+                </div>
+            </div>
+
+            <!-- 3. Dark of the Moon -->
+            <div class="movie-card glass-panel filter-item" data-category="live">
+                <div class="poster-container">
+                    <img src="../assets/images/m-transformer11.webp"
+                        alt="Dark of the Moon poster">
+                    <div class="poster-overlay">
+                        <button class="view-details-btn" onclick="openModal('tf3')">View Details</button>
+                    </div>
+                    <div class="rating-badge">★ 6.2</div>
+                </div>
+                <div class="movie-card-info">
+                    <span class="movie-year">2011</span> • <span class="movie-genre">Sci-Fi / Action</span>
+                    <h3 class="movie-title">Dark of the Moon</h3>
+                    <p class="movie-short-desc">The Autobots learn of a Cybertronian spacecraft hidden on the moon.</p>
+                </div>
+            </div>
+
+            <!-- 4. Age of Extinction -->
+            <div class="movie-card glass-panel filter-item" data-category="live">
+                <div class="poster-container">
+                    <img src="../assets/images/m-transformer14.webp"
+                        alt="Age of Extinction poster">
+                    <div class="poster-overlay">
+                        <button class="view-details-btn" onclick="openModal('tf4')">View Details</button>
+                    </div>
+                    <div class="rating-badge">★ 5.6</div>
+                </div>
+                <div class="movie-card-info">
+                    <span class="movie-year">2014</span> • <span class="movie-genre">Sci-Fi / Action</span>
+                    <h3 class="movie-title">Age of Extinction</h3>
+                    <p class="movie-short-desc">When humanity allies with a bounty hunter, the Autobots look for a new
+                        leader.</p>
+                </div>
+            </div>
+
+            <!-- 5. The Last Knight -->
+            <div class="movie-card glass-panel filter-item" data-category="live">
+                <div class="poster-container">
+                    <img src="../assets/images/m-transformer17.webp"
+                        alt="The Last Knight poster">
+                    <div class="poster-overlay">
+                        <button class="view-details-btn" onclick="openModal('tf5')">View Details</button>
+                    </div>
+                    <div class="rating-badge">★ 5.2</div>
+                </div>
+                <div class="movie-card-info">
+                    <span class="movie-year">2017</span> • <span class="movie-genre">Sci-Fi / Action</span>
+                    <h3 class="movie-title">The Last Knight</h3>
+                    <p class="movie-short-desc">A deadly threat from Earth's history re-emerges.</p>
+                </div>
+            </div>
+
+            <!-- 6. Bumblebee -->
+            <div class="movie-card glass-panel filter-item" data-category="live">
+                <div class="poster-container">
+                    <img src="../assets/images/m-transformer18.webp"
+                        alt="Bumblebee poster">
+                    <div class="poster-overlay">
+                        <button class="view-details-btn" onclick="openModal('bb')">View Details</button>
+                    </div>
+                    <div class="rating-badge">★ 6.7</div>
+                </div>
+                <div class="movie-card-info">
+                    <span class="movie-year">2018</span> • <span class="movie-genre">Sci-Fi / Action</span>
+                    <h3 class="movie-title">Bumblebee</h3>
+                    <p class="movie-short-desc">On the run in the year 1987, Bumblebee finds refuge in a junkyard.</p>
+                </div>
+            </div>
+
+            <!-- 7. Rise of the Beasts -->
+            <div class="movie-card glass-panel filter-item" data-category="live latest">
+                <div class="poster-container">
+                    <img src="../assets/images/m-transformer23.webp"
+                        alt="Rise of the Beasts poster">
+                    <div class="poster-overlay">
+                        <button class="view-details-btn" onclick="openModal('beasts')">View Details</button>
+                    </div>
+                    <div class="rating-badge">★ 6.1</div>
+                </div>
+                <div class="movie-card-info">
+                    <span class="movie-year">2023</span> • <span class="movie-genre">Sci-Fi / Action</span>
+                    <h3 class="movie-title">Rise of the Beasts</h3>
+                    <p class="movie-short-desc">A '90s globetrotting adventure with the Autobots and Maximals.</p>
+                </div>
+            </div>
+
+            <!-- 8. Transformers One -->
+            <div class="movie-card glass-panel filter-item" data-category="animated latest">
+                <div class="poster-container">
+                    <img src="../assets/images/m-transformer24.webp"
+                        alt="Transformers One poster">
+                    <div class="poster-overlay">
+                        <button class="view-details-btn" onclick="openModal('tfone')">View Details</button>
+                    </div>
+                    <div class="rating-badge">★ 7.8</div>
+                </div>
+                <div class="movie-card-info">
+                    <span class="movie-year">2024</span> • <span class="movie-genre">Animation / Sci-Fi</span>
+                    <h3 class="movie-title">Transformers One</h3>
+                    <p class="movie-short-desc">The untold origin story of Optimus Prime and Megatron.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline-section section">
+        <div class="section-header">
+            <div>
+                <span class="section-label">Database // History</span>
+                <h2 class="section-title">Release Timeline</h2>
+            </div>
+            <div class="header-divider"></div>
+        </div>
+        <div class="timeline-container">
+            <div class="timeline-line"></div>
+
+            <div class="timeline-node" data-year="2007">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h4>2007</h4>
+                    <p>Transformers</p>
+                </div>
+            </div>
+
+            <div class="timeline-node" data-year="2009">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h4>2009</h4>
+                    <p>Revenge of the Fallen</p>
+                </div>
+            </div>
+
+            <div class="timeline-node" data-year="2011">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h4>2011</h4>
+                    <p>Dark of the Moon</p>
+                </div>
+            </div>
+
+            <div class="timeline-node" data-year="2014">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h4>2014</h4>
+                    <p>Age of Extinction</p>
+                </div>
+            </div>
+
+            <div class="timeline-node" data-year="2017">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h4>2017</h4>
+                    <p>The Last Knight</p>
+                </div>
+            </div>
+
+            <div class="timeline-node" data-year="2018">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h4>2018</h4>
+                    <p>Bumblebee</p>
+                </div>
+            </div>
+
+            <div class="timeline-node" data-year="2023">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h4>2023</h4>
+                    <p>Rise of the Beasts</p>
+                </div>
+            </div>
+
+            <div class="timeline-node latest-node" data-year="2024">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h4>2024</h4>
+                    <p>Transformers One</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Content -->
+    <div id="movie-modal" class="modal-overlay">
+        <div class="modal-content glass-panel" id="modal-content-panel">
+            <button class="modal-close" onclick="closeModal()">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="modal-grid">
+                <div class="modal-poster">
+                    <img id="modal-img" src="" alt="Movie Poster">
+                </div>
+                <div class="modal-details">
+                    <div class="modal-rating"><span class="material-symbols-outlined fill"
+                            style="color: #facc15; font-size: 1rem; vertical-align: middle;">star</span> <span
+                            id="modal-rating-score"></span>/10 (IMDb)</div>
+                    <h2 id="modal-title" class="movie-title" style="margin: 0.5rem 0;"></h2>
+                    <p class="movie-card-info" style="margin-bottom: 1.5rem;">
+                        <span id="modal-year"></span> • <span id="modal-genre"></span>
+                    </p>
+                    <p id="modal-desc" class="modal-desc">
+                    </p>
+                    <div class="modal-meta">
+                        <strong>Director:</strong> <span id="modal-director"></span><br>
+                        <strong>Main Characters:</strong> <span id="modal-characters"></span>
+                    </div>
+                    <button class="btn-primary" style="margin-top: 2rem;" onclick="openTrailer()">Watch Trailer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-brand">CYBERTRON ARCHIVE</div>
+        <div class="footer-copyright">VIKASYADAV © 2026 CYBERTRON ARCHIVE. ALL SYSTEMS OPERATIONAL.</div>
+        <div class="footer-links">
+            <a class="footer-link" href="#">Privacy Protocol</a>
+            <a class="footer-link" href="#">Terms of Engagement</a>
+            <a class="footer-link" href="#">Support</a>
+        </div>
+    </footer>
+
+    <!-- Lenis & GSAP Scripts for consistent smooth scroll and reveal -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="../home/particles.js"></script> <!-- Reusing existing particles -->
+    <script src="script.js"></script>
+</body>
+
+</html>

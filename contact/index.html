@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport" />
+    <title>CYBERTRON | Contact</title>
+
+        <!-- ========================= -->
+    <!-- Basic SEO -->
+    <!-- ========================= -->
+    <title>CYBERTRON | Transformers Tribute Website</title>
+    <meta name="description"
+        content="A cinematic Transformers tribute experience featuring Autobots, Decepticons, movies, characters, gallery, and the war for Cybertron.">
+    <meta name="keywords"
+        content="Transformers, Cybertron, Optimus Prime, Bumblebee, Megatron, Autobots, Decepticons, Transformers Movies">
+    <meta name="author" content="Vikas Yadav">
+    <meta name="robots" content="index, follow">
+
+    <!-- ========================= -->
+    <!-- Theme Color -->
+    <!-- ========================= -->
+    <meta name="theme-color" content="#000000">
+
+    <!-- ========================= -->
+    <!-- Favicon -->
+    <!-- ========================= -->
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="../assets/images/favicon.png">
+
+    <!-- ========================= -->
+    <!-- Open Graph Tags -->
+    <!-- ========================= -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta property="og:description"
+        content="Explore the world of Autobots and Decepticons through a premium cinematic Transformers tribute experience.">
+    <meta property="og:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+    <meta property="og:url" content="https://cybertronuniverse.netlify.app/contact/index.html">
+    <meta property="og:site_name" content="CYBERTRON">
+
+    <!-- ========================= -->
+    <!-- Twitter / X Cards -->
+    <!-- ========================= -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta name="twitter:description" content="A premium cinematic Transformers tribute experience.">
+    <meta name="twitter:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+
+    <!-- ========================= -->
+    <!-- Mobile Optimization -->
+    <!-- ========================= -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Manrope:wght@200;300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&family=Exo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="../home/style.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar"></div>
+
+    <!-- TopNavBar -->
+    <nav class="navbar">
+        <div class="brand-logo">
+            CYBERTRON
+        </div>
+        <div class="nav-links">
+            <a class="nav-link" href="../index.html">Home</a>
+            <a class="nav-link" href="../about/index.html">About</a>
+            <a class="nav-link" href="../characters/index.html">Characters</a>
+            <a class="nav-link" href="../movies/index.html">Movies</a>
+            <a class="nav-link" href="../gallery/index.html">Gallery</a>
+            <a class="nav-link active" href="index.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="hamburger-btn" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="material-symbols-outlined hamburger-icon" id="hamburger-icon">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-nav-links">
+            <a class="mobile-nav-link" href="../index.html">Home</a>
+            <a class="mobile-nav-link" href="../about/index.html">About</a>
+            <a class="mobile-nav-link" href="../characters/index.html">Characters</a>
+            <a class="mobile-nav-link" href="../movies/index.html">Movies</a>
+            <a class="mobile-nav-link" href="../gallery/index.html">Gallery</a>
+            <a class="mobile-nav-link active" href="index.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1542838686-37ed7a9efc23?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Cybertron Cinematic Background" />
+            <div class="contact-hero-overlay"></div>
+            <div class="scanline-overlay scanline"></div>
+        </div>
+        <div class="contact-hero-content">
+            <div class="system-status">
+                <span class="system-status-text">COMMUNICATIONS // ESTABLISHED</span>
+            </div>
+            <h1 class="contact-headline">
+                <span class="accent-text">Contact</span> Us
+            </h1>
+            <p class="contact-subtitle">
+                <a href="../battle/index.html" style="color: #00f0ff; text-decoration: none; border-bottom: 1px dashed #00f0ff; transition: opacity 0.3s;" onmouseover="this.style.opacity=0.8" onmouseout="this.style.opacity=1">Join the Battle</a>. Connect with Us.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section">
+        <div class="contact-container">
+            
+            <!-- Left: Contact Form -->
+            <div class="contact-left glass-panel reveal" data-direction="left">
+                <div class="form-header">
+                    <span class="section-label">Transmission // secure</span>
+                    <h2 class="form-title">Send a Message</h2>
+                </div>
+                
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="input-group group-anim">
+                        <input type="text" id="name" name="name" class="modern-input" required />
+                        <label for="name" class="floating-label">Name</label>
+                        <div class="input-border"></div>
+                        <span class="material-symbols-outlined input-icon">person</span>
+                    </div>
+
+                    <div class="input-group group-anim">
+                        <input type="email" id="email" name="email" class="modern-input" required />
+                        <label for="email" class="floating-label">Email</label>
+                        <div class="input-border"></div>
+                        <span class="material-symbols-outlined input-icon">mail</span>
+                    </div>
+
+                    <div class="input-group group-anim">
+                        <input type="text" id="subject" name="subject" class="modern-input" required />
+                        <label for="subject" class="floating-label">Subject</label>
+                        <div class="input-border"></div>
+                        <span class="material-symbols-outlined input-icon">title</span>
+                    </div>
+
+                    <div class="input-group group-anim">
+                        <textarea id="message" name="message" class="modern-input modern-textarea" rows="5" required></textarea>
+                        <label for="message" class="floating-label">Message</label>
+                        <div class="input-border"></div>
+                        <span class="material-symbols-outlined input-icon" style="top: 1rem; transform: none;">chat</span>
+                    </div>
+
+                    <button type="submit" class="btn-primary form-submit ripple-btn">
+                        <span>Get In Touch</span>
+                        <div class="loader-container">
+                            <div class="loader"></div>
+                        </div>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Right: Contact Information -->
+            <div class="contact-right reveal" data-direction="right">
+                <div class="info-content-card">
+                    <div class="info-header">
+                        <span class="section-label">Location // Cybertron / Earth</span>
+                        <h2 class="info-title">Headquarters</h2>
+                    </div>
+
+                    <div class="info-list">
+                        <div class="info-item cyber-hover">
+                            <div class="icon-box">
+                                <span class="material-symbols-outlined">location_on</span>
+                            </div>
+                            <div class="info-text">
+                                <h3>Location</h3>
+                                <p>Mau, Uttar Pradesh</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item cyber-hover">
+                            <div class="icon-box">
+                                <span class="material-symbols-outlined">mail</span>
+                            </div>
+                            <div class="info-text">
+                                <h3>Transmission</h3>
+                                <p>vikasyadav7004@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item cyber-hover">
+                            <div class="icon-box">
+                                <span class="material-symbols-outlined">phone_in_talk</span>
+                            </div>
+                            <div class="info-text">
+                                <h3>Frequency</h3>
+                                <p>+91 7267968451</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-section">
+                        <h3 class="social-title">Global Network</h3>
+                        <div class="social-links">
+                            <!-- SVGs for precision social icons, matching glow theme -->
+                            <a href="https://www.linkedin.com/in/vikas-yadav-dev/" target="_blank" class="social-btn cyber-hover" aria-label="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </a>
+                            <a href="https://github.com/vikasyadav26" target="_blank" class="social-btn cyber-hover" aria-label="GitHub">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.instagram.com/vikasyadav_26/" target="_blank" class="social-btn cyber-hover" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini CTA Section or Embedded Map placeholder -->
+    <section class="cta-banner section">
+        <div class="cta-content glass-panel tech-border reveal" data-direction="up">
+            <h2>Ready to Join the Autobots?</h2>
+            <p>Our global operations are expanding. Reach out today.</p>
+        </div>
+    </section>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <span class="material-symbols-outlined check-icon">check_circle</span>
+            <div class="message">
+                <span class="text text-1">Success</span>
+                <span class="text text-2">Message transmitted successfully!</span>
+            </div>
+        </div>
+        <div class="toast-progress"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-brand">CYBERTRON ARCHIVE</div>
+        <div class="footer-copyright">vikasyadav © 2026 CYBERTRON ARCHIVE. ALL SYSTEMS OPERATIONAL.</div>
+        <div class="footer-links">
+            <a class="footer-link" href="#">Privacy Protocol</a>
+            <a class="footer-link" href="#">Terms of Engagement</a>
+            <a class="footer-link" href="#">Support</a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="../home/particles.js"></script> 
+    <script src="script.js"></script>
+</body>
+</html>

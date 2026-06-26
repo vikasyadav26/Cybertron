@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport" />
+    <title>CYBERTRON | Image Gallery</title>
+
+    <!-- ========================= -->
+    <!-- Basic SEO -->
+    <!-- ========================= -->
+    <title>CYBERTRON | Transformers Tribute Website</title>
+    <meta name="description"
+        content="A cinematic Transformers tribute experience featuring Autobots, Decepticons, movies, characters, gallery, and the war for Cybertron.">
+    <meta name="keywords"
+        content="Transformers, Cybertron, Optimus Prime, Bumblebee, Megatron, Autobots, Decepticons, Transformers Movies">
+    <meta name="author" content="Vikas Yadav">
+    <meta name="robots" content="index, follow">
+
+    <!-- ========================= -->
+    <!-- Theme Color -->
+    <!-- ========================= -->
+    <meta name="theme-color" content="#000000">
+
+    <!-- ========================= -->
+    <!-- Favicon -->
+    <!-- ========================= -->
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="../assets/images/favicon.png">
+
+    <!-- ========================= -->
+    <!-- Open Graph Tags -->
+    <!-- ========================= -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta property="og:description"
+        content="Explore the world of Autobots and Decepticons through a premium cinematic Transformers tribute experience.">
+    <meta property="og:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+    <meta property="og:url" content="https://cybertronuniverse.netlify.app/gallery/index.html">
+    <meta property="og:site_name" content="CYBERTRON">
+
+    <!-- ========================= -->
+    <!-- Twitter / X Cards -->
+    <!-- ========================= -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta name="twitter:description" content="A premium cinematic Transformers tribute experience.">
+    <meta name="twitter:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+
+    <!-- ========================= -->
+    <!-- Mobile Optimization -->
+    <!-- ========================= -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Manrope:wght@200;300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="../home/style.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <div class="scroll-progress-bar"></div>
+
+    <!-- TopNavBar -->
+    <nav class="navbar">
+        <div class="brand-logo">CYBERTRON</div>
+        <div class="nav-links">
+            <a class="nav-link" href="../index.html">Home</a>
+            <a class="nav-link" href="../about/index.html">About</a>
+            <a class="nav-link" href="../characters/index.html">Characters</a>
+            <a class="nav-link" href="../movies/index.html">Movies</a>
+            <a class="nav-link active" href="index.html">Gallery</a>
+            <a class="nav-link" href="../contact/index.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="hamburger-btn" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="material-symbols-outlined hamburger-icon" id="hamburger-icon">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-nav-links">
+            <a class="mobile-nav-link" href="../index.html">Home</a>
+            <a class="mobile-nav-link" href="../about/index.html">About</a>
+            <a class="mobile-nav-link" href="../characters/index.html">Characters</a>
+            <a class="mobile-nav-link" href="../movies/index.html">Movies</a>
+            <a class="mobile-nav-link" href="index.html">Gallery</a>
+            <a class="mobile-nav-link" href="../contact/index.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="gallery-hero">
+        <div class="hero-bg">
+            <img class="parallax-bg" data-speed="0.5" src="../assets/images/g-bg.webp" alt="Cybertron Background" />
+            <div class="gallery-hero-overlay"></div>
+            <div class="scanline-overlay scanline"></div>
+        </div>
+        <div class="gallery-hero-content">
+            <div class="system-status">
+                <span class="system-status-text">Visual Database // Online</span>
+            </div>
+            <h1 class="gallery-headline">Gallery</h1>
+            <p class="gallery-subtitle">Moments from the War for Cybertron</p>
+            <div class="hero-actions" style="justify-content: center; margin-top: 2rem;">
+                <button class="btn-primary" onclick="lenis.scrollTo('#gallery-grid-anchor')">Initialize Visuals</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="gallery-filter-section section">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="autobot">Autobots</button>
+            <button class="filter-btn" data-filter="decepticon">Decepticons</button>
+            <button class="filter-btn" data-filter="battle">Battle Scenes</button>
+            <button class="filter-btn" data-filter="vehicle">Vehicles</button>
+        </div>
+        <!-- Optional Image Categories Counter -->
+        <p class="category-counter">Showing <span id="gallery-count">10</span> items</p>
+    </section>
+
+    <!-- Masonry Gallery Layout -->
+    <section class="masonry-section section" id="gallery-grid-anchor" style="padding-top: 1rem;">
+        <div class="masonry-grid" id="masonry-grid">
+
+            <!-- Gallery Item 1 -->
+            <div class="masonry-item filter-item tilt-card" data-category="autobot" data-index="0">
+                <img loading="lazy" src="../assets/images/g-op.webp" alt="Optimus Prime" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Autobot Leader</span>
+                    <h3>Optimus Prime</h3>
+                </div>
+            </div>
+
+            <!-- Gallery Item 2 -->
+            <div class="masonry-item filter-item tilt-card" data-category="decepticon" data-index="1">
+                <img loading="lazy" src="../assets/images/g-mta.webp" alt="Megatron attack" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Decepticon Leader</span>
+                    <h3>Megatron Attack</h3>
+                </div>
+            </div>
+
+            <!-- Gallery Item 3 -->
+            <div class="masonry-item filter-item tilt-card" data-category="battle" data-index="2">
+                <img loading="lazy" src="../assets/images/g-bbb.webp" alt="Bumblebee in battle" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Combat Log</span>
+                    <h3>Bumblebee in Battle</h3>
+                </div>
+            </div>
+
+            <!-- Gallery Item 4 -->
+            <div class="masonry-item filter-item tilt-card" data-category="vehicle autobot" data-index="3">
+                <img loading="lazy" src="../assets/images/g-cvm.webp" alt="Camaro Vehicle Mode" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Alt Mode</span>
+                    <h3>Camaro Vehicle Mode</h3>
+                </div>
+            </div>
+
+            <!-- Gallery Item 5 -->
+            <div class="masonry-item filter-item tilt-card" data-category="decepticon battle" data-index="4">
+                <img loading="lazy" src="../assets/images/g-sar.webp" alt="Starscream Air Raid" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Air Assault</span>
+                    <h3>Starscream Air Raid</h3>
+                </div>
+            </div>
+
+            <!-- Gallery Item 6 -->
+            <div class="masonry-item filter-item tilt-card" data-category="location" data-index="5">
+                <img loading="lazy" src="../assets/images/g-cc.webp" alt="Cybertron City" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Homeworld</span>
+                    <h3>Cybertron City</h3>
+                </div>
+            </div>
+
+            <!-- Gallery Item 7 -->
+            <div class="masonry-item filter-item tilt-card" data-category="autobot battle" data-index="6">
+                <img loading="lazy" src="../assets/images/g-as.webp" alt="Autobot Squad" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Team Formation</span>
+                    <h3>Autobot Squad</h3>
+                </div>
+            </div>
+
+            <!-- Gallery Item 8 -->
+            <div class="masonry-item filter-item tilt-card" data-category="vehicle decepticon" data-index="7">
+                <img loading="lazy" src="../assets/images/g-f22r.webp" alt="F-22 Raptor Scan" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Alt Mode</span>
+                    <h3>F-22 Raptor Scan</h3>
+                </div>
+            </div>
+
+            <!-- Gallery Item 9 -->
+            <div class="masonry-item filter-item tilt-card" data-category="battle decepticon" data-index="8">
+                <img loading="lazy" src="../assets/images/g-sws.webp" alt="Soundwave Communications" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Reconnaissance</span>
+                    <h3>Soundwave Signals</h3>
+                </div>
+            </div>
+
+            <!-- Gallery Item 10 -->
+            <div class="masonry-item filter-item tilt-card" data-category="vehicle autobot" data-index="9">
+                <img loading="lazy" src="../assets/images/g-ft.webp" alt="Freightliner Truck" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Alt Mode</span>
+                    <h3>Freightliner Truck</h3>
+                </div>
+            </div>
+
+            <!-- Gallery Item 11 -->
+            <!-- <div class="masonry-item filter-item tilt-card" data-category="location" data-index="10">
+                <img loading="lazy" src="../assets/image/g-em.webp" alt="Energon Mine" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Resource Center</span>
+                    <h3>Energon Mine</h3>
+                </div>
+            </div> -->
+
+            <!-- Gallery Item 12 -->
+            <!-- <div class="masonry-item filter-item tilt-card" data-category="battle" data-index="11">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=600&q=80" alt="Final Stand" />
+                <div class="item-overlay"></div>
+                <div class="item-caption">
+                    <span class="img-type">Historical Archive</span>
+                    <h3>The Final Stand</h3>
+                </div>
+            </div> -->
+
+        </div>
+    </section>
+
+    <!-- Featured Banner Section -->
+    <section class="featured-banner-section">
+        <div class="featured-bg parallax-banner">
+            <img src="https://images.unsplash.com/photo-1586860010041-3eb28ec1a7e2?auto=format&fit=crop&w=2000&q=80"
+                alt="The Final Battle Background" />
+        </div>
+        <div class="featured-banner-overlay"></div>
+        <div class="featured-banner-content glass-panel" style="background: rgba(10,10,12,0.6);">
+            <h2 class="featured-headline">The Final Battle</h2>
+            <p class="featured-desc">Experience the epic conclusion to the war that ravaged a planet and echoed across
+                the stars.</p>
+            <!-- <button class="btn-primary" style="margin-top: 1.5rem;">Explore More</button> -->
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" id="lightbox-close">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev">
+            <span class="material-symbols-outlined">chevron_left</span>
+        </button>
+        <div class="lightbox-content-wrapper">
+            <img id="lightbox-img" class="lightbox-img" src="" alt="Enlarged gallery image">
+            <h3 id="lightbox-caption" class="lightbox-caption"></h3>
+        </div>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next">
+            <span class="material-symbols-outlined">chevron_right</span>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-brand">CYBERTRON ARCHIVE</div>
+        <div class="footer-copyright">VIKASYADAV © 2026 CYBERTRON ARCHIVE. ALL SYSTEMS OPERATIONAL.</div>
+        <div class="footer-links">
+            <a class="footer-link" href="#">Privacy Protocol</a>
+            <a class="footer-link" href="#">Terms of Engagement</a>
+            <a class="footer-link" href="#">Support</a>
+        </div>
+    </footer>
+
+    <!-- GSAP & Lenis -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="../home/particles.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport" />
+    <title>About | CYBERTRON — The Transformers Universe</title>
+
+        <!-- ========================= -->
+    <!-- Basic SEO -->
+    <!-- ========================= -->
+    <title>CYBERTRON | Transformers Tribute Website</title>
+    <meta name="description"
+        content="A cinematic Transformers tribute experience featuring Autobots, Decepticons, movies, characters, gallery, and the war for Cybertron.">
+    <meta name="keywords"
+        content="Transformers, Cybertron, Optimus Prime, Bumblebee, Megatron, Autobots, Decepticons, Transformers Movies">
+    <meta name="author" content="Vikas Yadav">
+    <meta name="robots" content="index, follow">
+
+    <!-- ========================= -->
+    <!-- Theme Color -->
+    <!-- ========================= -->
+    <meta name="theme-color" content="#000000">
+
+    <!-- ========================= -->
+    <!-- Favicon -->
+    <!-- ========================= -->
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="../assets/images/favicon.png">
+
+    <!-- ========================= -->
+    <!-- Open Graph Tags -->
+    <!-- ========================= -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta property="og:description"
+        content="Explore the world of Autobots and Decepticons through a premium cinematic Transformers tribute experience.">
+    <meta property="og:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+    <meta property="og:url" content="https://cybertronuniverse.netlify.app/about/index.html">
+    <meta property="og:site_name" content="CYBERTRON">
+
+    <!-- ========================= -->
+    <!-- Twitter / X Cards -->
+    <!-- ========================= -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta name="twitter:description" content="A premium cinematic Transformers tribute experience.">
+    <meta name="twitter:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+
+    <!-- ========================= -->
+    <!-- Mobile Optimization -->
+    <!-- ========================= -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+    <meta name="description"
+        content="Discover the epic story of the Transformers universe — the origin of Cybertron, the Great War, Autobot heroes vs Decepticon villains, and the legendary leaders who shaped history." />
+
+    <!-- Google Fonts: Orbitron + Exo 2 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Exo+2:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar"></div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" id="navbar">
+        <a class="brand-logo" href="../index.html">CYBERTRON</a>
+        <div class="nav-links">
+            <a class="nav-link" href="../index.html">Home</a>
+            <a class="nav-link active" href="index.html">About</a>
+            <a class="nav-link" href="../characters/index.html">Characters</a>
+            <a class="nav-link" href="../movies/index.html">Movies</a>
+            <a class="nav-link" href="../gallery/index.html">Gallery</a>
+            <a class="nav-link" href="../contact/index.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <!-- Hamburger: Material Icon toggle button -->
+            <button class="hamburger-btn" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="material-symbols-outlined hamburger-icon" id="hamburger-icon">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-nav-links">
+            <a class="mobile-nav-link" href="../index.html">Home</a>
+            <a class="mobile-nav-link active" href="index.html">About</a>
+            <a class="mobile-nav-link" href="../characters/index.html">Characters</a>
+            <a class="mobile-nav-link" href="../movies/index.html">Movies</a>
+            <a class="mobile-nav-link" href="../gallery/index.html">Gallery</a>
+            <a class="mobile-nav-link" href="../contact/index.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- ==================== A. HERO SECTION ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="../assets/images/about-bg.webp"
+                alt="Cybertron war scene with metallic skies" />
+            <div class="hero-bg-overlay"></div>
+            <div class="scanline-overlay scanline"></div>
+        </div>
+        <div class="hero-content">
+            <div class="system-status">
+                <span class="system-status-text">Archive Initialized // Cybertron Historical Database</span>
+            </div>
+            <h1 class="hero-headline">
+                The Transformers<br /><span class="accent-text">Universe</span>
+            </h1>
+            <p class="hero-body">
+                More Than Meets The Eye — A saga spanning millions of years, two factions, and the fate of an entire
+                civilization.
+            </p>
+            <div class="hero-actions">
+                <button class="btn-primary"
+                    onclick="document.getElementById('intro').scrollIntoView({behavior:'smooth'})">Explore More</button>
+                <button class="btn-secondary"
+                    onclick="document.getElementById('leaders').scrollIntoView({behavior:'smooth'})">Meet the
+                    Leaders</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-indicator-text">Scroll to Initiate</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ==================== B. INTRODUCTION SECTION ==================== -->
+    <section class="intro-section" id="intro">
+        <div class="intro-inner">
+            <!-- Text Column -->
+            <div class="intro-text" id="intro-text">
+                <span class="section-label">// Origin Record</span>
+                <h2 class="section-title intro-title">The War That<br />Shattered A World</h2>
+                <p class="intro-body">
+                    Long before humans walked the Earth, the planet <strong>Cybertron</strong> thrived — a world of
+                    living machines, powered by the mystical energy known as <em>Energon</em> and blessed by the
+                    god-like entity <strong>Primus</strong>.
+                </p>
+                <p class="intro-body">
+                    From this world rose two factions that would wage a war lasting millennia: the noble <span
+                        class="cyan-text">Autobots</span>, defenders of freedom and sentient life; and the ruthless
+                    <span class="red-text">Decepticons</span>, who sought dominion over all.
+                </p>
+                <div class="intro-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">4M+</span>
+                        <span class="stat-label">Years of War</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">2</span>
+                        <span class="stat-label">Factions</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">Energon Sparks</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Image Column -->
+            <div class="intro-image" id="intro-image">
+                <div class="intro-img-wrapper">
+                    <img src="../assets/images/about-war.webp"
+                        alt="Ruined Cybertron battlefield after the great Transformers war" />
+                    <div class="intro-img-overlay"></div>
+                    <div class="intro-img-badge glass-panel">
+                        <span class="material-symbols-outlined fill badge-icon">language</span>
+                        <span class="badge-text">Cybertron Prime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== C. ORIGIN TIMELINE ==================== -->
+    <section class="timeline-section" id="timeline">
+        <div class="timeline-header">
+            <span class="section-label">// Chronological Archive</span>
+            <h2 class="section-title">Origin Timeline</h2>
+            <p class="timeline-sub">The events that forged an eternal conflict</p>
+        </div>
+        <div class="timeline-container">
+            <!-- Node 1 -->
+            <div class="timeline-item" data-side="left">
+                <div class="timeline-content glass-panel">
+                    <span class="timeline-era">ERA 01</span>
+                    <h3 class="timeline-title">The Allspark Ignition</h3>
+                    <p class="timeline-desc">Primus, the benevolent creator, forged the Allspark — an infinite energy
+                        cube that birthed the first Cybertronian life forms. Cybertron blazed with light and creation.
+                    </p>
+                </div>
+                <div class="timeline-node">
+                    <span class="material-symbols-outlined fill node-icon">star</span>
+                </div>
+                <div class="timeline-spacer"></div>
+            </div>
+            <!-- Node 2 -->
+            <div class="timeline-item" data-side="right">
+                <div class="timeline-spacer"></div>
+                <div class="timeline-node">
+                    <span class="material-symbols-outlined fill node-icon">groups</span>
+                </div>
+                <div class="timeline-content glass-panel">
+                    <span class="timeline-era">ERA 02</span>
+                    <h3 class="timeline-title">The Golden Age</h3>
+                    <p class="timeline-desc">Under the Thirteen Primes — the first Transformers — Cybertron flourished.
+                        Science, art, and culture thrived in an age of unparalleled prosperity and peace.</p>
+                </div>
+            </div>
+            <!-- Node 3 -->
+            <div class="timeline-item" data-side="left">
+                <div class="timeline-content glass-panel">
+                    <span class="timeline-era">ERA 03</span>
+                    <h3 class="timeline-title">Rise of Megatron</h3>
+                    <p class="timeline-desc">From the gladiator pits of Kaon rose Megatron, a revolutionary who rallied
+                        the oppressed. His hunger for power corrupted his vision, transforming him into a tyrant who
+                        named his army the Decepticons.</p>
+                </div>
+                <div class="timeline-node red-node">
+                    <span class="material-symbols-outlined fill node-icon">gavel</span>
+                </div>
+                <div class="timeline-spacer"></div>
+            </div>
+            <!-- Node 4 -->
+            <div class="timeline-item" data-side="right">
+                <div class="timeline-spacer"></div>
+                <div class="timeline-node">
+                    <span class="material-symbols-outlined fill node-icon">shield</span>
+                </div>
+                <div class="timeline-content glass-panel">
+                    <span class="timeline-era">ERA 04</span>
+                    <h3 class="timeline-title">The Autobot Resistance</h3>
+                    <p class="timeline-desc">Orion Pax — a humble data clerk — was chosen by the ancient Matrix of
+                        Leadership, becoming Optimus Prime. He united the free Transformers under the Autobot banner to
+                        protect all life.</p>
+                </div>
+            </div>
+            <!-- Node 5 -->
+            <div class="timeline-item" data-side="left">
+                <div class="timeline-content glass-panel">
+                    <span class="timeline-era">ERA 05</span>
+                    <h3 class="timeline-title">The Great War</h3>
+                    <p class="timeline-desc">Cybertron was consumed by war for millions of years. Cities were razed, the
+                        planet's core depleted. Both factions eventually launched into space, carrying their conflict
+                        across galaxies — until they reached Earth.</p>
+                </div>
+                <div class="timeline-node red-node">
+                    <span class="material-symbols-outlined fill node-icon">explosion</span>
+                </div>
+                <div class="timeline-spacer"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== D. AUTOBOTS VS DECEPTICONS SPLIT SCREEN ==================== -->
+    <section class="factions-section" id="factions">
+        <!-- Autobots -->
+        <div class="faction-panel autobot-panel">
+            <img src="../assets/images/about-autobots.webp" alt="Blue heroic robotic textures representing Autobots" />
+            <div class="faction-overlay autobot-overlay"></div>
+            <div class="faction-content">
+                <div class="faction-symbol autobot-symbol">
+                    <span class="material-symbols-outlined fill">shield</span>
+                </div>
+                <h3 class="faction-title autobot-txt">Autobots</h3>
+                <p class="faction-motto autobot-motto">FREEDOM IS THE RIGHT OF ALL SENTIENT BEINGS</p>
+                <ul class="faction-traits">
+                    <li><span class="material-symbols-outlined fill trait-icon cyan-text">check_circle</span> Defenders
+                        of Life</li>
+                    <li><span class="material-symbols-outlined fill trait-icon cyan-text">check_circle</span> Protectors
+                        of Earth</li>
+                    <li><span class="material-symbols-outlined fill trait-icon cyan-text">check_circle</span> Guided by
+                        Honor &amp; Sacrifice</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="divider-container">
+            <div class="faction-divider"></div>
+        </div>
+
+        <!-- Decepticons -->
+        <div class="faction-panel decepticon-panel">
+            <img src="../assets/images/about-decepticons.webp"
+                alt="Dark red mechanical textures representing Decepticons" />
+            <div class="faction-overlay decepticon-overlay"></div>
+            <div class="faction-content">
+                <div class="faction-symbol decepticon-symbol">
+                    <span class="material-symbols-outlined fill">bolt</span>
+                </div>
+                <h3 class="faction-title decepticon-txt">Decepticons</h3>
+                <p class="faction-motto decepticon-motto">PEACE THROUGH TYRANNY</p>
+                <ul class="faction-traits">
+                    <li><span class="material-symbols-outlined fill trait-icon red-text">cancel</span> Conquerors of
+                        Worlds</li>
+                    <li><span class="material-symbols-outlined fill trait-icon red-text">cancel</span> Driven by
+                        Domination</li>
+                    <li><span class="material-symbols-outlined fill trait-icon red-text">cancel</span> Masters of
+                        Deception</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== E. LEADERS SECTION ==================== -->
+    <section class="leaders-section section" id="leaders">
+        <div class="section-header">
+            <div>
+                <span class="section-label">// Command Structure</span>
+                <h2 class="section-title">The Leaders</h2>
+            </div>
+            <div class="header-divider"></div>
+        </div>
+
+        <div class="leaders-grid">
+            <!-- Optimus Prime -->
+            <div class="leader-card glass-panel autobot-card" id="card-optimus">
+                <div class="leader-card-img">
+                    <img src="../assets/images/about-op.webp" alt="Optimus Prime — Leader of the Autobots" />
+                    <div class="leader-img-overlay autobot-img-overlay"></div>
+                    <div class="leader-badge autobot-badge">Autobot</div>
+                </div>
+                <div class="leader-card-body">
+                    <div class="leader-icon autobot-icon-bg">
+                        <span class="material-symbols-outlined fill">shield</span>
+                    </div>
+                    <h3 class="leader-name">Optimus Prime</h3>
+                    <span class="leader-rank cyan-text">Commander // Autobot Leader</span>
+                    <p class="leader-desc">
+                        Originally a humble archivist named Orion Pax, Optimus Prime was chosen by the ancient Matrix of
+                        Leadership. A paragon of courage, wisdom, and self-sacrifice, he leads not from power but from
+                        conviction — that every sentient being deserves to live free.
+                    </p>
+                    <div class="leader-stats">
+                        <div class="stat-chip autobot-chip">
+                            <span class="material-symbols-outlined fill">bolt</span> Strength: MAX
+                        </div>
+                        <div class="stat-chip autobot-chip">
+                            <span class="material-symbols-outlined fill">psychology</span> Wisdom: MAX
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Megatron -->
+            <div class="leader-card glass-panel decepticon-card" id="card-megatron">
+                <div class="leader-card-img">
+                    <img src="../assets/images/about-mt.webp"
+                        alt="Megatron — Lord of the Decepticons" />
+                    <div class="leader-img-overlay decepticon-img-overlay"></div>
+                    <div class="leader-badge decepticon-badge">Decepticon</div>
+                </div>
+                <div class="leader-card-body">
+                    <div class="leader-icon decepticon-icon-bg">
+                        <span class="material-symbols-outlined fill">gavel</span>
+                    </div>
+                    <h3 class="leader-name">Megatron</h3>
+                    <span class="leader-rank red-text">Tyrant // Decepticon Lord</span>
+                    <p class="leader-desc">
+                        Born in the gladiatorial pits of Kaon, Megatron rose through sheer brutality to challenge the
+                        corrupt Cybertronian caste system. His brilliance is matched only by his cruelty — a visionary
+                        whose ideology collapsed into obsession and tyranny.
+                    </p>
+                    <div class="leader-stats">
+                        <div class="stat-chip decepticon-chip">
+                            <span class="material-symbols-outlined fill">bolt</span> Power: MAX
+                        </div>
+                        <div class="stat-chip decepticon-chip">
+                            <span class="material-symbols-outlined fill">skull</span> Ruthlessness: MAX
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== F. WAR SECTION — CINEMATIC PARALLAX ==================== -->
+    <section class="war-section" id="war">
+        <div class="war-bg">
+            <img src="../assets/images/about-war-collide.webp"
+                alt="Epic battle scene with fire and destruction" />
+        </div>
+        <div class="war-overlay"></div>
+        <div class="scanline-overlay scanline"></div>
+        <div class="war-content">
+            <span class="section-label">// The Great War</span>
+            <h2 class="war-title">When Worlds <span class="accent-text">Collide</span></h2>
+            <p class="war-body">
+                The war between Autobots and Decepticons did not end on Cybertron — it followed them across the cosmos.
+                When their Ark crashed on Earth millions of years ago, both factions lay dormant until humanity's
+                advanced technology reawakened them. Now Earth stands at the epicenter of an ancient conflict older than
+                human civilization itself. Cities crumble under the weight of their battles. Governments scramble for
+                control. And in the chaos, humanity must decide — <em>whose side are they on?</em>
+            </p>
+            <div class="war-metrics">
+                <div class="war-metric">
+                    <span class="metric-value accent-text">~65M</span>
+                    <span class="metric-label">Years Dormant on Earth</span>
+                </div>
+                <div class="war-metric-divider"></div>
+                <div class="war-metric">
+                    <span class="metric-value red-text">12+</span>
+                    <span class="metric-label">Major Earth Battles</span>
+                </div>
+                <div class="war-metric-divider"></div>
+                <div class="war-metric">
+                    <span class="metric-value accent-text">1</span>
+                    <span class="metric-label">Planet Left Standing</span>
+                </div>
+            </div>
+        </div>
+        <!-- Corner Accents -->
+        <div class="decor-tl"></div>
+        <div class="decor-br"></div>
+    </section>
+
+    <!-- ==================== G. TECHNOLOGY SECTION ==================== -->
+    <section class="tech-section section" id="technology">
+        <div class="section-header">
+            <div>
+                <span class="section-label">// Technical Database</span>
+                <h2 class="section-title">The Science of Transformation</h2>
+            </div>
+            <div class="header-divider"></div>
+        </div>
+        <div class="tech-grid">
+            <!-- Tech Card 1 -->
+            <div class="tech-card glass-panel" id="tech-1">
+                <div class="tech-card-icon">
+                    <span class="material-symbols-outlined fill">autorenew</span>
+                </div>
+                <h3 class="tech-card-title">Transformation Cog</h3>
+                <p class="tech-card-desc">A bio-mechanical organ unique to Cybertronians — the T-Cog enables
+                    near-instantaneous molecular restructuring. Losing it means permanent stasis in one form.</p>
+            </div>
+            <!-- Tech Card 2 -->
+            <div class="tech-card glass-panel" id="tech-2">
+                <div class="tech-card-icon">
+                    <span class="material-symbols-outlined fill">bolt</span>
+                </div>
+                <h3 class="tech-card-title">Energon</h3>
+                <p class="tech-card-desc">The lifeblood of all Cybertronians — Energon is a crystallized energy source
+                    that powers bodies, weapons, and space-faring vessels. It is also critically finite.</p>
+            </div>
+            <!-- Tech Card 3 -->
+            <div class="tech-card glass-panel" id="tech-3">
+                <div class="tech-card-icon">
+                    <span class="material-symbols-outlined fill">memory</span>
+                </div>
+                <h3 class="tech-card-title">The Allspark</h3>
+                <p class="tech-card-desc">A limitless source of creation — the Allspark can animate machines, create new
+                    Cybertronians, and reshape matter. Both factions have waged wars across galaxies to control it.</p>
+            </div>
+            <!-- Tech Card 4 -->
+            <div class="tech-card glass-panel" id="tech-4">
+                <div class="tech-card-icon">
+                    <span class="material-symbols-outlined fill">sensors</span>
+                </div>
+                <h3 class="tech-card-title">Cybertronian Physiology</h3>
+                <p class="tech-card-desc">Each Transformer is a unique machine — custom-built with specific alt-modes
+                    (vehicles, jets, weapons) that reflect their role. Their metallic forms grant superhuman durability
+                    and strength.</p>
+            </div>
+            <!-- Tech Card 5 -->
+            <div class="tech-card glass-panel" id="tech-5">
+                <div class="tech-card-icon">
+                    <span class="material-symbols-outlined fill">apps</span>
+                </div>
+                <h3 class="tech-card-title">Space Bridge</h3>
+                <p class="tech-card-desc">Technology allowing near-instant transit between planets. The Decepticons'
+                    mastery of Space Bridges gave them strategic superiority — capable of deploying forces anywhere in
+                    the galaxy.</p>
+            </div>
+            <!-- Tech Card 6 -->
+            <div class="tech-card glass-panel" id="tech-6">
+                <div class="tech-card-icon">
+                    <span class="material-symbols-outlined fill">favorite</span>
+                </div>
+                <h3 class="tech-card-title">The Spark</h3>
+                <p class="tech-card-desc">The soul of every Cybertronian — a pure, glowing energy core housed within the
+                    chest cavity. When the Spark is extinguished, the Transformer ceases to exist. It is their most
+                    precious possession.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== I. FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-brand">CYBERTRON ARCHIVE</div>
+        <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Twitter">
+                <span class="material-symbols-outlined">tag</span>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+                <span class="material-symbols-outlined">play_circle</span>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+                <span class="material-symbols-outlined">photo_camera</span>
+            </a>
+            <a href="#" class="social-link" aria-label="Discord">
+                <span class="material-symbols-outlined">forum</span>
+            </a>
+        </div>
+        <div class="footer-copyright">VIKASYADAV © 2026 CYBERTRON ARCHIVE. ALL SYSTEMS OPERATIONAL.</div>
+        <div class="footer-links">
+            <a class="footer-link" href="#">Privacy Protocol</a>
+            <a class="footer-link" href="#">Terms of Engagement</a>
+            <a class="footer-link" href="#">Support</a>
+        </div>
+    </footer>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <!-- Lenis Smooth Scrolling -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <!-- GSAP + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- About Page Scripts -->
+    <script src="script.js"></script>
+    <!-- Particle Canvas -->
+    <script src="particles.js"></script>
+</body>
+
+</html>

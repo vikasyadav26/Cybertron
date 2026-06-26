@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport" />
+    <title>Characters | CYBERTRON Archive</title>
+
+        <!-- ========================= -->
+    <!-- Basic SEO -->
+    <!-- ========================= -->
+    <title>CYBERTRON | Transformers Tribute Website</title>
+    <meta name="description"
+        content="A cinematic Transformers tribute experience featuring Autobots, Decepticons, movies, characters, gallery, and the war for Cybertron.">
+    <meta name="keywords"
+        content="Transformers, Cybertron, Optimus Prime, Bumblebee, Megatron, Autobots, Decepticons, Transformers Movies">
+    <meta name="author" content="Vikas Yadav">
+    <meta name="robots" content="index, follow">
+
+    <!-- ========================= -->
+    <!-- Theme Color -->
+    <!-- ========================= -->
+    <meta name="theme-color" content="#000000">
+
+    <!-- ========================= -->
+    <!-- Favicon -->
+    <!-- ========================= -->
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="../assets/images/favicon.png">
+
+    <!-- ========================= -->
+    <!-- Open Graph Tags -->
+    <!-- ========================= -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta property="og:description"
+        content="Explore the world of Autobots and Decepticons through a premium cinematic Transformers tribute experience.">
+    <meta property="og:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+    <meta property="og:url" content="https://cybertronuniverse.netlify.app/characters/index.html">
+    <meta property="og:site_name" content="CYBERTRON">
+
+    <!-- ========================= -->
+    <!-- Twitter / X Cards -->
+    <!-- ========================= -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta name="twitter:description" content="A premium cinematic Transformers tribute experience.">
+    <meta name="twitter:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+
+    <!-- ========================= -->
+    <!-- Mobile Optimization -->
+    <!-- ========================= -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Exo:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+    
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar"></div>
+
+    <!-- TopNavBar -->
+    <nav class="navbar">
+        <div class="brand-logo">
+            CYBERTRON
+        </div>
+        <div class="nav-links">
+            <a class="nav-link" href="../index.html">Home</a>
+            <a class="nav-link" href="../about/index.html">About</a>
+            <a class="nav-link active" href="index.html">Characters</a>
+            <a class="nav-link" href="../movies/index.html">Movies</a>
+            <a class="nav-link" href="../gallery/index.html">Gallery</a>
+            <a class="nav-link" href="../contact/index.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="hamburger-btn" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="material-symbols-outlined hamburger-icon" id="hamburger-icon">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-nav-links">
+            <a class="mobile-nav-link" href="../index.html">Home</a>
+            <a class="mobile-nav-link" href="../about/index.html">About</a>
+            <a class="mobile-nav-link active" href="index.html">Characters</a>
+            <a class="mobile-nav-link" href="../movies/index.html">Movies</a>
+            <a class="mobile-nav-link" href="../gallery/index.html">Gallery</a>
+            <a class="mobile-nav-link" href="../contact/index.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-characters">
+        <div class="hero-bg">
+            <img src="../assets/images/home-bg.webp" alt="Epic Transformers Battle" />
+            <div class="hero-bg-overlay"></div>
+            <div class="scanline-overlay scanline"></div>
+        </div>
+        <div class="hero-content text-center">
+            <h1 class="hero-headline glitch-text" data-text="Transformers Characters">
+                Transformers <br /><span class="accent-text">Characters</span>
+            </h1>
+            <p class="hero-subheadline">
+                Heroes and Villains of Cybertron
+            </p>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-indicator-text">Initiate Scanning</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section class="characters-section">
+        <!-- Filter & Search Bar -->
+        <div class="controls-container">
+            <div class="search-wrapper">
+                <span class="material-symbols-outlined search-icon">search</span>
+                <input type="text" id="character-search" placeholder="Search Data Core..." autocomplete="off">
+            </div>
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All Profiles</button>
+                <button class="filter-btn filter-autobot" data-filter="autobot">Autobots</button>
+                <button class="filter-btn filter-decepticon" data-filter="decepticon">Decepticons</button>
+            </div>
+        </div>
+
+        <!-- Dynamic Characters Grid -->
+        <div class="characters-grid" id="characters-grid">
+            <!-- Cards will be injected by JavaScript -->
+        </div>
+
+        <!-- No Results Fallback -->
+        <div class="no-results hidden" id="no-results">
+            <span class="material-symbols-outlined xl-icon">warning</span>
+            <h2>No Records Found</h2>
+            <p>The queried designation does not exist in the Cybertron Archive.</p>
+        </div>
+    </section>
+
+    <!-- Character Detail Modal -->
+    <div class="modal hidden" id="character-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content glass-panel">
+            <button class="modal-close" aria-label="Close Modal">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="modal-split">
+                <div class="modal-img-container">
+                    <img id="modal-img" src="" alt="Character Portrait">
+                    <div class="modal-img-overlay"></div>
+                </div>
+                <div class="modal-details">
+                    <span class="modal-faction-label" id="modal-faction-label">Faction // Role</span>
+                    <h2 class="modal-title" id="modal-title">Character Name</h2>
+                    
+                    <div class="mechanics-grid">
+                        <div class="stat-item">
+                            <p class="stat-label">Alt Mode</p>
+                            <p class="stat-value" id="modal-alt-mode">Unknown</p>
+                        </div>
+                        <div class="stat-item">
+                            <p class="stat-label">Combat Role</p>
+                            <p class="stat-value" id="modal-combat-role">Unknown</p>
+                        </div>
+                    </div>
+
+                    <div class="modal-description" id="modal-desc">
+                        Full character description here.
+                    </div>
+                    
+                    <div class="modal-abilities">
+                        <h3>Primary Armaments</h3>
+                        <ul id="modal-weapons">
+                            <!-- Injected dynamically -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-brand">CYBERTRON ARCHIVE</div>
+        <div class="footer-copyright">VIKASYADAV © 2026 CYBERTRON ARCHIVE. ALL SYSTEMS OPERATIONAL.</div>
+        <div class="footer-links">
+            <a class="footer-link" href="#">Privacy Protocol</a>
+            <a class="footer-link" href="#">Terms of Engagement</a>
+            <a class="footer-link" href="#">Support</a>
+        </div>
+    </footer>
+
+    <!-- Libraries -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

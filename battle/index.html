@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport" />
+    <title>CYBERTRON | Join The Battle</title>
+
+        <!-- ========================= -->
+    <!-- Basic SEO -->
+    <!-- ========================= -->
+    <title>CYBERTRON | Transformers Tribute Website</title>
+    <meta name="description"
+        content="A cinematic Transformers tribute experience featuring Autobots, Decepticons, movies, characters, gallery, and the war for Cybertron.">
+    <meta name="keywords"
+        content="Transformers, Cybertron, Optimus Prime, Bumblebee, Megatron, Autobots, Decepticons, Transformers Movies">
+    <meta name="author" content="Vikas Yadav">
+    <meta name="robots" content="index, follow">
+
+    <!-- ========================= -->
+    <!-- Theme Color -->
+    <!-- ========================= -->
+    <meta name="theme-color" content="#000000">
+
+    <!-- ========================= -->
+    <!-- Favicon -->
+    <!-- ========================= -->
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="../assets/images/favicon.png">
+
+    <!-- ========================= -->
+    <!-- Open Graph Tags -->
+    <!-- ========================= -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta property="og:description"
+        content="Explore the world of Autobots and Decepticons through a premium cinematic Transformers tribute experience.">
+    <meta property="og:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+    <meta property="og:url" content="https://cybertronuniverse.netlify.app/battle/index.html">
+    <meta property="og:site_name" content="CYBERTRON">
+
+    <!-- ========================= -->
+    <!-- Twitter / X Cards -->
+    <!-- ========================= -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CYBERTRON | Transformers Tribute Website">
+    <meta name="twitter:description" content="A premium cinematic Transformers tribute experience.">
+    <meta name="twitter:image" content="https://cybertronuniverse.netlify.app//assets/images/og-image.webp">
+
+    <!-- ========================= -->
+    <!-- Mobile Optimization -->
+    <!-- ========================= -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+    <!-- Fonts matching the project -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Manrope:wght@200;300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&family=Exo+2:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap"
+        rel="stylesheet" />
+    <!-- Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a class="brand-logo" href="../index.html">CYBERTRON</a>
+        <div class="nav-links">
+            <a class="nav-link" href="../index.html">Home</a>
+            <a class="nav-link" href="../about/index.html">About</a>
+            <a class="nav-link" href="../characters/index.html">Characters</a>
+            <a class="nav-link" href="../movies/index.html">Movies</a>
+            <a class="nav-link" href="../gallery/index.html">Gallery</a>
+            <a class="nav-link" href="../contact/index.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="hamburger-btn" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="material-symbols-outlined hamburger-icon" id="hamburger-icon">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-nav-links">
+            <a class="mobile-nav-link" href="../index.html">Home</a>
+            <a class="mobile-nav-link" href="../about/index.html">About</a>
+            <a class="mobile-nav-link" href="../characters/index.html">Characters</a>
+            <a class="mobile-nav-link" href="../movies/index.html">Movies</a>
+            <a class="mobile-nav-link" href="../gallery/index.html">Gallery</a>
+            <a class="mobile-nav-link" href="../contact/index.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-bg-overlay"></div>
+            <div class="scanline-overlay scanline"></div>
+        </div>
+        <div class="hero-content">
+            <div class="system-status">
+                <span class="system-status-text">Recruitment Protocol // Active</span>
+            </div>
+            <h1 class="hero-headline reveal-up">JOIN THE BATTLE</h1>
+            <p class="hero-body reveal-up">
+                Choose your allegiance and become part of the war for Cybertron. The battlefield awaits your orders.
+            </p>
+            <div class="cybertron-symbol-wrapper reveal-scale">
+                <img src="../assets/images/agps.webp" alt="Glowing Cybertron planet symbol" class="cybertron-symbol" />
+                <div class="symbol-glow"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-indicator-text">Initiate Interface</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- SECTION 1 — CHOOSE YOUR FACTION -->
+    <section class="section factions-container">
+        <div class="section-header reveal-up">
+            <div>
+                <span class="section-label">Select Allegiance // Core Choices</span>
+                <h2 class="section-title">Choose Your Faction</h2>
+            </div>
+            <div class="header-divider"></div>
+        </div>
+
+        <div class="factions-grid">
+            <!-- Autobots Faction Card -->
+            <div class="faction-card autobot-card glass-panel tilt-card reveal-left">
+                <div class="card-bg-img-wrapper">
+                    <img src="../assets/images/about-autobots.webp" alt="Autobot Team" loading="lazy" />
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="faction-card-content">
+                    <div class="faction-badge cyan-glow">
+                        <span class="material-symbols-outlined fill">shield</span>
+                    </div>
+                    <h3 class="faction-card-title autobot-text">AUTOBOTS</h3>
+                    <p class="faction-quote">"Freedom is the right of all sentient beings."</p>
+                    <ul class="faction-features">
+                        <li><span class="checkmark">✔</span> Protect Earth</li>
+                        <li><span class="checkmark">✔</span> Defend Humanity</li>
+                        <li><span class="checkmark">✔</span> Fight for Justice</li>
+                        <li><span class="checkmark">✔</span> Led by Optimus Prime</li>
+                    </ul>
+                    <button class="btn-primary enlist-btn ripple-btn" data-faction="autobots">
+                        JOIN AUTOBOTS
+                    </button>
+                </div>
+            </div>
+
+            <!-- Decepticons Faction Card -->
+            <div class="faction-card decepticon-card glass-panel tilt-card reveal-right">
+                <div class="card-bg-img-wrapper">
+                    <img src="../assets/images/about-decepticons.webp" alt="Decepticon Team" loading="lazy" />
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="faction-card-content">
+                    <div class="faction-badge red-glow">
+                        <span class="material-symbols-outlined fill">bolt</span>
+                    </div>
+                    <h3 class="faction-card-title decepticon-text">DECEPTICONS</h3>
+                    <p class="faction-quote">"Peace through tyranny."</p>
+                    <ul class="faction-features">
+                        <li><span class="checkmark">✔</span> Seek Power</li>
+                        <li><span class="checkmark">✔</span> Dominate Worlds</li>
+                        <li><span class="checkmark">✔</span> Follow Megatron</li>
+                        <li><span class="checkmark">✔</span> Rule Cybertron</li>
+                    </ul>
+                    <button class="btn-secondary enlist-btn ripple-btn" data-faction="decepticons">
+                        JOIN DECEPTICONS
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6 — FEATURED LEADERS -->
+    <section class="section leaders-section">
+        <div class="section-header reveal-up">
+            <div>
+                <span class="section-label">Commander Roster // Active Generals</span>
+                <h2 class="section-title">Featured Leaders</h2>
+            </div>
+            <div class="header-divider"></div>
+        </div>
+
+        <div class="leaders-grid">
+            <!-- Optimus Prime -->
+            <div class="flip-card reveal-stagger">
+                <div class="flip-card-inner glass-panel border-cyan">
+                    <div class="flip-card-front">
+                        <img src="../assets/images/ch-op.webp" alt="Optimus Prime" loading="lazy" />
+                        <div class="leader-front-content">
+                            <span class="leader-faction autobot-badge">AUTOBOT</span>
+                            <h3 class="leader-name">Optimus Prime</h3>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <span class="leader-faction-label autobot-text">AUTOBOT // COMMANDER</span>
+                        <h4 class="leader-back-title">Optimus Prime</h4>
+                        <p class="leader-back-role">Supreme Commander</p>
+                        <p class="leader-bio">Determined to defend Earth, holding the Matrix of Leadership. Possesses unmatched tactical resolve.</p>
+                        <div class="leader-stats-bar">
+                            <div class="bar-stat"><span>STRENGTH</span><div class="bar-fill cyan-bar" style="width: 100%;"></div></div>
+                            <div class="bar-stat"><span>LOGIC</span><div class="bar-fill cyan-bar" style="width: 90%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bumblebee -->
+            <div class="flip-card reveal-stagger">
+                <div class="flip-card-inner glass-panel border-cyan">
+                    <div class="flip-card-front">
+                        <img src="../assets/images/ch-bbbee.webp" alt="Bumblebee" loading="lazy" />
+                        <div class="leader-front-content">
+                            <span class="leader-faction autobot-badge">AUTOBOT</span>
+                            <h3 class="leader-name">Bumblebee</h3>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <span class="leader-faction-label autobot-text">AUTOBOT // SCOUT</span>
+                        <h4 class="leader-back-title">Bumblebee</h4>
+                        <p class="leader-back-role">Special Ops Scout</p>
+                        <p class="leader-bio">Small but fearless, specializing in stealth extraction and infiltration behind enemy line perimeters.</p>
+                        <div class="leader-stats-bar">
+                            <div class="bar-stat"><span>SPEED</span><div class="bar-fill cyan-bar" style="width: 100%;"></div></div>
+                            <div class="bar-stat"><span>COURAGE</span><div class="bar-fill cyan-bar" style="width: 100%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ironhide -->
+            <div class="flip-card reveal-stagger">
+                <div class="flip-card-inner glass-panel border-cyan">
+                    <div class="flip-card-front">
+                        <img src="../assets/images/ch-ih.webp" alt="Ironhide" loading="lazy" />
+                        <div class="leader-front-content">
+                            <span class="leader-faction autobot-badge">AUTOBOT</span>
+                            <h3 class="leader-name">Ironhide</h3>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <span class="leader-faction-label autobot-text">AUTOBOT // SPECIALIST</span>
+                        <h4 class="leader-back-title">Ironhide</h4>
+                        <p class="leader-back-role">Weapons Specialist</p>
+                        <p class="leader-bio">Heavy weapons division head. Covered in thick trithyllium-steel alloy armor plates.</p>
+                        <div class="leader-stats-bar">
+                            <div class="bar-stat"><span>FIREPOWER</span><div class="bar-fill cyan-bar" style="width: 95%;"></div></div>
+                            <div class="bar-stat"><span>DURABILITY</span><div class="bar-fill cyan-bar" style="width: 90%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ratchet -->
+            <div class="flip-card reveal-stagger">
+                <div class="flip-card-inner glass-panel border-cyan">
+                    <div class="flip-card-front">
+                        <img src="../assets/images/ch-rc.webp" alt="Ratchet" loading="lazy" />
+                        <div class="leader-front-content">
+                            <span class="leader-faction autobot-badge">AUTOBOT</span>
+                            <h3 class="leader-name">Ratchet</h3>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <span class="leader-faction-label autobot-text">AUTOBOT // MEDIC</span>
+                        <h4 class="leader-back-title">Ratchet</h4>
+                        <p class="leader-back-role">Chief Medical Officer</p>
+                        <p class="leader-bio">Highly accomplished technician, maintaining systems grid logic, recovery protocols, and repair bays.</p>
+                        <div class="leader-stats-bar">
+                            <div class="bar-stat"><span>INTELLIGENCE</span><div class="bar-fill cyan-bar" style="width: 95%;"></div></div>
+                            <div class="bar-stat"><span>SKILL</span><div class="bar-fill cyan-bar" style="width: 90%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Megatron -->
+            <div class="flip-card reveal-stagger">
+                <div class="flip-card-inner glass-panel border-red">
+                    <div class="flip-card-front">
+                        <img src="../assets/images/ch-mt.webp" alt="Megatron" loading="lazy" />
+                        <div class="leader-front-content">
+                            <span class="leader-faction decepticon-badge">DECEPTICON</span>
+                            <h3 class="leader-name">Megatron</h3>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <span class="leader-faction-label red-text">DECEPTICON // COMMANDER</span>
+                        <h4 class="leader-back-title">Megatron</h4>
+                        <p class="leader-back-role">Supreme Overlord</p>
+                        <p class="leader-bio">Fierce warlord seeking total cosmic dominion through force. Possesses high-caliber fusion cannon weaponry.</p>
+                        <div class="leader-stats-bar">
+                            <div class="bar-stat"><span>STRENGTH</span><div class="bar-fill red-bar" style="width: 100%;"></div></div>
+                            <div class="bar-stat"><span>FIREPOWER</span><div class="bar-fill red-bar" style="width: 100%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Starscream -->
+            <div class="flip-card reveal-stagger">
+                <div class="flip-card-inner glass-panel border-red">
+                    <div class="flip-card-front">
+                        <img src="../assets/images/ch-sc.webp" alt="Starscream" loading="lazy" />
+                        <div class="leader-front-content">
+                            <span class="leader-faction decepticon-badge">DECEPTICON</span>
+                            <h3 class="leader-name">Starscream</h3>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <span class="leader-faction-label red-text">DECEPTICON // SEEKER</span>
+                        <h4 class="leader-back-title">Starscream</h4>
+                        <p class="leader-back-role">Air Commander</p>
+                        <p class="leader-bio">Hypersonic jet squadron leader. Highly ambitious, plotting to overthrow leadership at all costs.</p>
+                        <div class="leader-stats-bar">
+                            <div class="bar-stat"><span>SPEED</span><div class="bar-fill red-bar" style="width: 95%;"></div></div>
+                            <div class="bar-stat"><span>RANK</span><div class="bar-fill red-bar" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soundwave -->
+            <div class="flip-card reveal-stagger">
+                <div class="flip-card-inner glass-panel border-red">
+                    <div class="flip-card-front">
+                        <img src="../assets/images/ch-sw.webp" alt="Soundwave" loading="lazy" />
+                        <div class="leader-front-content">
+                            <span class="leader-faction decepticon-badge">DECEPTICON</span>
+                            <h3 class="leader-name">Soundwave</h3>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <span class="leader-faction-label red-text">DECEPTICON // ESPIONAGE</span>
+                        <h4 class="leader-back-title">Soundwave</h4>
+                        <p class="leader-back-role">Communications Officer</p>
+                        <p class="leader-bio">Extremely silent spy chief deploying small minicons. Records and decrypts global telemetries.</p>
+                        <div class="leader-stats-bar">
+                            <div class="bar-stat"><span>INTELLIGENCE</span><div class="bar-fill red-bar" style="width: 95%;"></div></div>
+                            <div class="bar-stat"><span>LOYALTY</span><div class="bar-fill red-bar" style="width: 100%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shockwave -->
+            <div class="flip-card reveal-stagger">
+                <div class="flip-card-inner glass-panel border-red">
+                    <div class="flip-card-front">
+                        <img src="../assets/images/ch-skw.webp" alt="Shockwave" loading="lazy" />
+                        <div class="leader-front-content">
+                            <span class="leader-faction decepticon-badge">DECEPTICON</span>
+                            <h3 class="leader-name">Shockwave</h3>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <span class="leader-faction-label red-text">DECEPTICON // SCIENTIST</span>
+                        <h4 class="leader-back-title">Shockwave</h4>
+                        <p class="leader-back-role">Operations Scientist</p>
+                        <p class="leader-bio">Operates strictly on core logistical algorithms, conducting experiments to advance military operations.</p>
+                        <div class="leader-stats-bar">
+                            <div class="bar-stat"><span>LOGIC</span><div class="bar-fill red-bar" style="width: 100%;"></div></div>
+                            <div class="bar-stat"><span>SKILL</span><div class="bar-fill red-bar" style="width: 95%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Tactical Enlistment Confirmation Modal -->
+    <div class="enlistment-modal hidden" id="enlist-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container glass-panel">
+            <button class="modal-close-btn" id="modal-close">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="modal-scanline scanline"></div>
+            <div class="modal-body-content">
+                <div class="modal-icon-header">
+                    <span class="material-symbols-outlined" id="modal-faction-icon">shield</span>
+                </div>
+                <h3 class="modal-alert-title" id="modal-title">ENLISTMENT INITIATED</h3>
+                <div class="modal-divider"></div>
+                <p class="modal-alert-body" id="modal-text">Establishing command transmission...</p>
+                <div class="tactical-hud-data">
+                    <div class="hud-item"><span>ENLISTMENT ID //</span><span id="hud-id">CY-8902</span></div>
+                    <div class="hud-item"><span>INITIAL RANK //</span><span>SCOUT [LVL 1]</span></div>
+                    <div class="hud-item"><span>ENERGON STATE //</span><span>SYNCHRONIZED</span></div>
+                </div>
+                <button class="btn-primary close-modal-action ripple-btn" id="modal-confirm">
+                    CONFIRM ORDERS
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-brand">CYBERTRON ARCHIVE</div>
+        <div class="footer-copyright">VIKASYADAV © 2026 CYBERTRON ARCHIVE. ALL SYSTEMS OPERATIONAL.</div>
+        <div class="footer-links">
+            <a class="footer-link" href="#">Privacy Protocol</a>
+            <a class="footer-link" href="#">Terms of Engagement</a>
+            <a class="footer-link" href="#">Support</a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+    <script src="particles.js"></script>
+</body>
+
+</html>
